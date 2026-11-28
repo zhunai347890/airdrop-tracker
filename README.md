@@ -1,6 +1,6 @@
 # airdrop-tracker
 
-**Track airdrop eligibility, snapshots and reward history.**
+**Personal research journal for public onchain campaign data.**
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) ![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg) ![Status](https://img.shields.io/badge/Status-active-green.svg)
 
@@ -10,7 +10,7 @@
 
 
 ## Overview
-A local-first research journal for airdrop campaigns: record snapshot dates, eligibility criteria, expected and received rewards, and export a CSV report. No wallet connection, no private keys.
+A local-first, read-only research journal for **public onchain programs**: record published snapshot dates, public criteria and your own notes, then export a CSV report. No wallet connection, no private keys, no token claims and no interaction automation.
 
 ## Features
 - `AirdropRecord` model with project, chain, snapshot, criteria and status.
@@ -32,7 +32,7 @@ python src/tracker.py --demo
 | `chain` | Chain identifier |
 | `snapshot` | Snapshot date (ISO 8601) |
 | `criteria` | Eligibility notes |
-| `status` | `watching` / `eligible` / `claimed` |
+| `status` | `watching` / `eligible` / `reviewed` |
 
 ## Safety
 Track public information only. Do not store seed phrases, exchange credentials or KYC documents here.
