@@ -1,0 +1,16 @@
+[
+  {
+    "project": "example",
+    "chain": "11155111",
+    "snapshot": "2026-01-01",
+    "criteria": "public testnet activity",
+    "status": "watching"
+  },
+  {
+    "project": "example",
+    "chain": "11155111",
+    "snapshot": "2026-01-01",
+    "criteria": "public testnet activity",
+    "status": "watching"
+  }
+]

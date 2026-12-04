@@ -22,7 +22,7 @@ A local-first, read-only research journal for **public onchain programs**: recor
 ```bash
 git clone https://github.com/zhunai347890/airdrop-tracker.git
 cd airdrop-tracker
-python src/tracker.py --demo
+python src/airdrop_tracker.py --demo
 ```
 
 ## Data fields
